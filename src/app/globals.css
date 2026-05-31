@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+@theme {
+  --color-beige-light: #FDFBF7;
+  --color-beige-dark: #F5EFE6;
+  --color-forest: #1E352F;
+  --color-forest-light: #2C4C3E;
+  --color-earth-brown: #6E5A44;
+  --color-earth-light: #8D7A68;
+  --color-charcoal: #121212;
+  --color-charcoal-light: #1F1F1F;
+  --color-olive: #556B2F;
+  --color-olive-light: #8F9779;
+  
+  --font-serif: var(--font-serif), Georgia, serif;
+  --font-sans: var(--font-sans), system-ui, sans-serif;
+}
+
+:root {
+  --background: #FDFBF7;
+  --foreground: #1E352F;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  overflow-x: hidden;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom transitions and scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #FDFBF7;
+}
+::-webkit-scrollbar-thumb {
+  background: #8D7A68;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #1E352F;
+}
+
+/* Luxury card shadow */
+.luxury-shadow {
+  box-shadow: 0 4px 30px rgba(30, 53, 47, 0.05);
+}
+
+.luxury-shadow-hover:hover {
+  box-shadow: 0 10px 40px rgba(30, 53, 47, 0.1);
+}
